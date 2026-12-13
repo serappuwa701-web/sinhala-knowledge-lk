@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d1b" />
+  <title>සිංහල Knowledge LK | දැනුම සොයන ඔබට</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="සිංහල Knowledge LK home">
+      <span class="brand-mark">K<span>+</span></span>
+      <span class="brand-name">සිංහල <b>Knowledge LK</b><small>LEARN • GROW • SHARE</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#home" class="nav-link active">මුල් පිටුව</a>
+      <a href="#categories" class="nav-link">විෂයයන්</a>
+      <a href="#library" class="nav-link">සියලු වීඩියෝ</a>
+      <a href="#about" class="nav-link">අප ගැන</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">☼</button>
+      <button class="admin-btn" id="openAdmin">Admin Login <span>↗</span></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ශ්‍රී ලංකාවේ දැනුමට අලුත් අවකාශයක්</div>
+        <h1>දැනුම සොයන ඔබට,<br><span>අලුත් ලෝකයක්.</span></h1>
+        <p class="hero-desc">ඔබට අවශ්‍ය අධ්‍යාපනික වීඩියෝ එකම තැනකින් සොයාගන්න. තාක්ෂණය, නිර්මාණකරණය, විද්‍යාව සහ තවත් බොහෝ දේ සිංහලෙන් ඉගෙනගන්න.</p>
+        <div class="hero-search">
+          <span>⌕</span><input id="heroSearch" type="search" placeholder="ඔබට ඉගෙනගන්න අවශ්‍ය දේ සොයන්න..." />
+          <button id="heroSearchBtn">සොයන්න</button>
+        </div>
+        <div class="hero-meta"><span>✦ නොමිලේ ඉගෙනගන්න</span><span>▶ YouTube වීඩියෝ</span><span>◈ නව දැනුම</span></div>
+      </div>
+      <div class="hero-art" aria-label="Learning illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-core"><div class="core-glow"></div><div class="book-icon">▤</div><div class="core-caption">KNOWLEDGE<br><b>IS POWER</b></div></div>
+        <div class="float-card card-ai"><span class="float-icon">✧</span><div><b>AI & Tech</b><small>අනාගතය ඉගෙනගන්න</small></div></div>
+        <div class="float-card card-code"><span class="float-icon">⌘</span><div><b>Programming</b><small>අලුත් හැකියාවන්</small></div></div>
+        <div class="float-card card-play"><span class="float-icon">▶</span><div><b>Learn by video</b><small>ඔබේ වේගයෙන්</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong id="statVideos">0</strong><span>අධ්‍යාපනික වීඩියෝ</span></div>
+      <div><strong id="statCategories">10</strong><span>විෂය කාණ්ඩ</span></div>
+      <div><strong>100%</strong><span>දැනුමට කැපවූවක්</span></div>
+      <div><strong>24/7</strong><span>ඉගෙනගන්න නිදහස</span></div>
+    </section>
+
+    <section class="section-wrap category-section" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">EXPLORE BY TOPIC</div><h2>ඔබ කැමති විෂයය <span>තෝරන්න.</span></h2></div><a href="#library" class="text-link">සියල්ල බලන්න ↗</a></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section-wrap library-section" id="library">
+      <div class="section-heading library-heading"><div><div class="eyebrow">THE LEARNING LIBRARY</div><h2>දැනුමට <span>පිවිසෙන්න.</span></h2><p>ඔබ වෙනුවෙන් තෝරාගත් අධ්‍යාපනික වීඩියෝ.</p></div></div>
+      <div class="filter-row">
+        <div class="filter-chips" id="filterChips"><button class="chip selected" data-filter="all">සියල්ල</button></div>
+        <div class="library-tools"><input id="videoSearch" type="search" placeholder="වීඩියෝ සොයන්න..." /><select id="sortSelect" aria-label="Sort videos"><option value="new">අලුත්ම ඒවා</option><option value="title">නම අනුව</option></select></div>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>වීඩියෝ හමු වුණේ නැහැ</h3><p>වෙනත් වචනයක් හෝ කාණ්ඩයක් භාවිතා කර සොයන්න.</p></div>
+    </section>
+
+    <section class="cta section-wrap">
+      <div class="cta-orb"></div><div><div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div><h2>අදම ඉගෙනගැනීම <span>ආරම්භ කරන්න.</span></h2><p>කුඩා පියවරකින් විශාල දැනුමක් කරා යමු.</p></div>
+      <a href="#library" class="cta-button">වීඩියෝ බලන්න <span>→</span></a>
+    </section>
+
+    <section class="about section-wrap" id="about"><div class="about-mark">K<span>+</span></div><div><div class="eyebrow">ABOUT US</div><h2>සිංහල Knowledge LK</h2><p>අන්තර්ජාලයේ ඇති ප්‍රයෝජනවත් අධ්‍යාපනික YouTube වීඩියෝ පහසුවෙන් සොයාගැනීමට සහ විෂය අනුව සංවිධානය කරගැනීමට නිර්මාණය කළ ඉගෙනුම් අවකාශයකි.</p></div></section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">සිංහල <b>Knowledge LK</b></a><span>© <span id="year"></span> සිංහල Knowledge LK. Learn something new every day.</span><a href="#home">ඉහළට ↑</a></footer>
+
+  <div class="modal-backdrop hidden" id="videoModal">
+    <div class="modal video-modal"><button class="modal-close" data-close="videoModal">×</button><div class="player-wrap" id="playerWrap"></div><div class="video-modal-info"><div><span class="modal-category" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p></div><button class="save-btn" id="modalSave">♡ Save</button></div><a id="youtubeLink" class="youtube-link" target="_blank" rel="noopener">YouTube හි බලන්න ↗</a></div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="adminModal">
+    <div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button>
+      <div class="admin-login" id="adminLogin"><div class="admin-logo">K+</div><div class="eyebrow">KNOWLEDGE LK CONTROL ROOM</div><h2>Admin වෙත පිවිසෙන්න</h2><p>වීඩියෝ සහ කාණ්ඩ කළමනාකරණය කරන්න.</p><form id="loginForm"><label>Username<input id="adminUser" autocomplete="username" required placeholder="admin" /></label><label>Password<input id="adminPass" type="password" autocomplete="current-password" required placeholder="Password" /></label><button class="primary-btn full-btn" type="submit">Login →</button><div class="login-hint">Demo login: <b>admin</b> / <b>knowledge123</b></div><p class="login-error" id="loginError"></p></form></div>
+      <div class="admin-panel hidden" id="adminPanel">
+        <div class="admin-panel-head"><div><div class="eyebrow">CONTROL PANEL</div><h2>Admin Dashboard</h2></div><button class="logout-btn" id="logoutBtn">Logout ↗</button></div>
+        <div class="admin-stats"><div><b id="adminVideoCount">0</b><span>Videos</span></div><div><b id="adminCategoryCount">0</b><span>Categories</span></div></div>
+        <form id="videoForm" class="admin-form"><h3 id="formHeading">＋ අලුත් වීඩියෝවක් එක් කරන්න</h3><input type="hidden" id="editId" /><label>Video Title<input id="videoTitle" required maxlength="120" placeholder="වීඩියෝවේ නම" /></label><label>YouTube URL<input id="videoUrl" required type="url" placeholder="https://www.youtube.com/watch?v=..." /></label><label>Category<select id="videoCategory" required></select></label><label>Description<textarea id="videoDescription" rows="3" placeholder="වීඩියෝව ගැන කෙටි විස්තරයක්..."></textarea></label><div class="form-actions"><button class="primary-btn" type="submit" id="submitVideo">වීඩියෝව එක් කරන්න</button><button class="secondary-btn hidden" type="button" id="cancelEdit">අවලංගු කරන්න</button></div><p class="form-message" id="formMessage"></p></form>
+        <div class="admin-list-head"><h3>වීඩියෝ කළමනාකරණය</h3><span id="adminListCount"></span></div><div class="admin-video-list" id="adminVideoList"></div>
+        <div class="admin-note">මෙය front-end demo එකකි. Login සහ දත්ත මෙම browser එකේ පමණක් පවතී. සැබෑ public website එකකට ආරක්ෂිත backend authentication සහ database එකක් සම්බන්ධ කරන්න.</div>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
