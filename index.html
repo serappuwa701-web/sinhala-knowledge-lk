@@ -89,17 +89,21 @@
 
   <div class="modal-backdrop hidden" id="adminModal">
     <div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button>
-      <div class="admin-login" id="adminLogin"><div class="admin-logo">K+</div><div class="eyebrow">KNOWLEDGE LK CONTROL ROOM</div><h2>Admin වෙත පිවිසෙන්න</h2><p>වීඩියෝ සහ කාණ්ඩ කළමනාකරණය කරන්න.</p><form id="loginForm"><label>Username<input id="adminUser" autocomplete="username" required placeholder="admin" /></label><label>Password<input id="adminPass" type="password" autocomplete="current-password" required placeholder="Password" /></label><button class="primary-btn full-btn" type="submit">Login →</button><div class="login-hint">Demo login: <b>admin</b> / <b>knowledge123</b></div><p class="login-error" id="loginError"></p></form></div>
+      <div class="admin-login" id="adminLogin"><div class="admin-logo">K+</div><div class="eyebrow">KNOWLEDGE LK CONTROL ROOM</div><h2>Admin වෙත පිවිසෙන්න</h2><p>වීඩියෝ සහ කාණ්ඩ කළමනාකරණය කරන්න.</p><form id="loginForm"><label>Email Address<input id="adminEmail" type="email" autocomplete="username" required placeholder="admin@example.com" /></label><label>Password<input id="adminPass" type="password" autocomplete="current-password" required placeholder="Firebase password" /></label><button class="primary-btn full-btn" id="loginSubmit" type="submit">Secure Login →</button><p class="login-error" id="loginError" role="alert"></p></form></div>
       <div class="admin-panel hidden" id="adminPanel">
         <div class="admin-panel-head"><div><div class="eyebrow">CONTROL PANEL</div><h2>Admin Dashboard</h2></div><button class="logout-btn" id="logoutBtn">Logout ↗</button></div>
         <div class="admin-stats"><div><b id="adminVideoCount">0</b><span>Videos</span></div><div><b id="adminCategoryCount">0</b><span>Categories</span></div></div>
         <form id="videoForm" class="admin-form"><h3 id="formHeading">＋ අලුත් වීඩියෝවක් එක් කරන්න</h3><input type="hidden" id="editId" /><label>Video Title<input id="videoTitle" required maxlength="120" placeholder="වීඩියෝවේ නම" /></label><label>YouTube URL<input id="videoUrl" required type="url" placeholder="https://www.youtube.com/watch?v=..." /></label><label>Category<select id="videoCategory" required></select></label><label>Description<textarea id="videoDescription" rows="3" placeholder="වීඩියෝව ගැන කෙටි විස්තරයක්..."></textarea></label><div class="form-actions"><button class="primary-btn" type="submit" id="submitVideo">වීඩියෝව එක් කරන්න</button><button class="secondary-btn hidden" type="button" id="cancelEdit">අවලංගු කරන්න</button></div><p class="form-message" id="formMessage"></p></form>
         <div class="admin-list-head"><h3>වීඩියෝ කළමනාකරණය</h3><span id="adminListCount"></span></div><div class="admin-video-list" id="adminVideoList"></div>
-        <div class="admin-note">මෙය front-end demo එකකි. Login සහ දත්ත මෙම browser එකේ පමණක් පවතී. සැබෑ public website එකකට ආරක්ෂිත backend authentication සහ database එකක් සම්බන්ධ කරන්න.</div>
+        <div class="admin-note">🔒 Firebase Authentication සහ Cloud Firestore මඟින් ආරක්ෂිතව කළමනාකරණය වේ. Admin අවසරය ඇති ගිණුමට පමණක් වීඩියෝ එක් කිරීම, සංස්කරණය සහ මකා දැමීම කළ හැක.</div>
       </div>
     </div>
   </div>
   <div class="toast" id="toast"></div>
+  <!-- Firebase Web SDK (compat) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
