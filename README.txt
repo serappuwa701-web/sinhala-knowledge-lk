@@ -32,11 +32,7 @@ Firebase web config එක browser එකට පෙනෙන public configuratio
 
 සටහන: Firestore collection එකේ තවම ලේඛන නොමැති නම් වීඩියෝ ලැයිස්තුව හිස්ව පෙන්වයි. Admin Dashboard එකෙන් පළමු වීඩියෝව එක් කරන්න.
 
-
-Adsterra දැන්වීම්
-------------------
-- Adsterra scripts තුන index.html තුළ එක් කර ඇත.
-- Banner code එක සඳහා container ID එක දැන්වීම් ස්ථානයේ තබා ඇත.
-- ලබාදුන් direct ad URL එක අනුග්‍රහක සබැඳියක් ලෙස පෙන්වයි.
-- Adsterra dashboard එකෙන් site/domain එක approve කර ඇති බවත්, ad units සක්‍රිය බවත් තහවුරු කරන්න.
-- දැන්වීම් පෙන්වීම Adsterra approval, browser settings/ad blockers සහ network availability මත රඳා පවතී.
+Theme
+- Minimal, clean layout with Light and Dark modes.
+- Use the sun/moon button in the top navigation to switch modes.
+- Your selected mode is saved in this browser using localStorage.

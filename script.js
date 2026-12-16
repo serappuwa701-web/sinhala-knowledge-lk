@@ -121,8 +121,22 @@ $("#modalSave").addEventListener("click",()=>currentVideo&&toggleSave(currentVid
 $("#videoSearch").addEventListener("input",renderVideos);$("#sortSelect").addEventListener("change",renderVideos);
 function doSearch(){ $("#videoSearch").value=$("#heroSearch").value;renderVideos();$("#library").scrollIntoView({behavior:"smooth"}); }
 $("#heroSearchBtn").addEventListener("click",doSearch);$("#heroSearch").addEventListener("keydown",e=>{if(e.key==="Enter")doSearch();});
-$("#themeBtn").addEventListener("click",()=>{document.body.classList.toggle("light");localStorage.setItem("klk_theme",document.body.classList.contains("light")?"light":"dark");});
-if(localStorage.getItem("klk_theme")==="light")document.body.classList.add("light");
+// Light + dark theme toggle; saved locally without affecting Firebase data.
+const savedTheme=localStorage.getItem("klk_theme");
+if(savedTheme==="dark") document.body.classList.remove("light");
+else document.body.classList.add("light");
+function updateThemeButton(){
+ const light=document.body.classList.contains("light");
+ $("#themeBtn").textContent=light?"☾":"☼";
+ $("#themeBtn").title=light?"Dark mode":"Light mode";
+ $("#themeBtn").setAttribute("aria-label",light?"Switch to dark mode":"Switch to light mode");
+}
+updateThemeButton();
+$("#themeBtn").addEventListener("click",()=>{
+ document.body.classList.toggle("light");
+ localStorage.setItem("klk_theme",document.body.classList.contains("light")?"light":"dark");
+ updateThemeButton();
+});
 $("#mobileMenu").addEventListener("click",()=>$(".desktop-nav").classList.toggle("open"));
 document.querySelectorAll(".nav-link").forEach(a=>a.addEventListener("click",()=>$(".desktop-nav").classList.remove("open")));
 $("#year").textContent=new Date().getFullYear();
