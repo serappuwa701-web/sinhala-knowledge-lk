@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080d1b" />
+  <meta name="theme-color" content="#f7f8fa" />
   <title>සිංහල Knowledge LK | දැනුම සොයන ඔබට</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="light">
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="home">
+    <a class="brand" href="#" aria-label="සිංහල Knowledge LK home">
       <span class="brand-mark">K<span>+</span></span>
       <span class="brand-name">සිංහල <b>Knowledge LK</b><small>LEARN • GROW • SHARE</small></span>
     </a>
@@ -24,9 +24,9 @@
       <a href="#about" class="nav-link">අප ගැන</a>
     </nav>
     <div class="top-actions">
-      <button class="icon-btn" id="themeBtn" title="Toggle theme">☼</button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">☼</button>
       <button class="admin-btn" id="openAdmin">Admin Login <span>↗</span></button>
-      <button class="mobile-menu" id="mobileMenu">☰</button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
     </div>
   </header>
 
@@ -35,129 +35,72 @@
       <div class="hero-copy">
         <div class="eyebrow"><span class="live-dot"></span> ශ්‍රී ලංකාවේ දැනුමට අලුත් අවකාශයක්</div>
         <h1>දැනුම සොයන ඔබට,<br><span>අලුත් ලෝකයක්.</span></h1>
-        <p class="hero-desc">ඔබට අවශ්‍ය අධ්‍යාපනික වීඩියෝ එකම තැනකින් සොයාගන්න.</p>
+        <p class="hero-desc">ඔබට අවශ්‍ය අධ්‍යාපනික වීඩියෝ එකම තැනකින් සොයාගන්න. තාක්ෂණය, නිර්මාණකරණය, විද්‍යාව සහ තවත් බොහෝ දේ සිංහලෙන් ඉගෙනගන්න.</p>
         <div class="hero-search">
-          <span>⌕</span><input id="heroSearch" type="search" placeholder="සොයන්න..." />
+          <span>⌕</span><input id="heroSearch" type="search" placeholder="ඔබට ඉගෙනගන්න අවශ්‍ය දේ සොයන්න..." />
           <button id="heroSearchBtn">සොයන්න</button>
         </div>
-        <div class="hero-meta"><span>✦ නොමිලේ</span><span>▶ YouTube</span><span>◈ නව දැනුම</span></div>
+        <div class="hero-meta"><span>✦ නොමිලේ ඉගෙනගන්න</span><span>▶ YouTube වීඩියෝ</span><span>◈ නව දැනුම</span></div>
       </div>
-      <div class="hero-art">
+      <div class="hero-art" aria-label="Learning illustration">
         <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
         <div class="hero-core"><div class="core-glow"></div><div class="book-icon">▤</div><div class="core-caption">KNOWLEDGE<br><b>IS POWER</b></div></div>
-        <div class="float-card card-ai"><span class="float-icon">✧</span><div><b>AI & Tech</b><small>ඉගෙනගන්න</small></div></div>
-        <div class="float-card card-code"><span class="float-icon">⌘</span><div><b>Programming</b><small>හැකියාවන්</small></div></div>
+        <div class="float-card card-ai"><span class="float-icon">✧</span><div><b>AI & Tech</b><small>අනාගතය ඉගෙනගන්න</small></div></div>
+        <div class="float-card card-code"><span class="float-icon">⌘</span><div><b>Programming</b><small>අලුත් හැකියාවන්</small></div></div>
         <div class="float-card card-play"><span class="float-icon">▶</span><div><b>Learn by video</b><small>ඔබේ වේගයෙන්</small></div></div>
       </div>
     </section>
 
     <section class="stats section-wrap">
-      <div><strong id="statVideos">0</strong><span>වීඩියෝ</span></div>
-      <div><strong id="statCategories">10</strong><span>කාණ්ඩ</span></div>
-      <div><strong>100%</strong><span>දැනුමට</span></div>
-      <div><strong>24/7</strong><span>නිදහස</span></div>
+      <div><strong id="statVideos">0</strong><span>අධ්‍යාපනික වීඩියෝ</span></div>
+      <div><strong id="statCategories">10</strong><span>විෂය කාණ්ඩ</span></div>
+      <div><strong>100%</strong><span>දැනුමට කැපවූවක්</span></div>
+      <div><strong>24/7</strong><span>ඉගෙනගන්න නිදහස</span></div>
     </section>
 
     <section class="section-wrap category-section" id="categories">
-      <div class="section-heading"><div><div class="eyebrow">EXPLORE</div><h2>විෂයය <span>තෝරන්න.</span></h2></div><a href="#library" class="text-link">සියල්ල ↗</a></div>
+      <div class="section-heading"><div><div class="eyebrow">EXPLORE BY TOPIC</div><h2>ඔබ කැමති විෂයය <span>තෝරන්න.</span></h2></div><a href="#library" class="text-link">සියල්ල බලන්න ↗</a></div>
       <div class="category-grid" id="categoryGrid"></div>
     </section>
 
     <section class="section-wrap library-section" id="library">
-      <div class="section-heading library-heading"><div><div class="eyebrow">LIBRARY</div><h2>දැනුමට <span>පිවිසෙන්න.</span></h2><p>ඔබ වෙනුවෙන් තෝරාගත් වීඩියෝ.</p></div></div>
+      <div class="section-heading library-heading"><div><div class="eyebrow">THE LEARNING LIBRARY</div><h2>දැනුමට <span>පිවිසෙන්න.</span></h2><p>ඔබ වෙනුවෙන් තෝරාගත් අධ්‍යාපනික වීඩියෝ.</p></div></div>
       <div class="filter-row">
         <div class="filter-chips" id="filterChips"><button class="chip selected" data-filter="all">සියල්ල</button></div>
-        <div class="library-tools"><input id="videoSearch" type="search" placeholder="සොයන්න..." /><select id="sortSelect"><option value="new">අලුත්ම</option><option value="title">නම අනුව</option></select></div>
+        <div class="library-tools"><input id="videoSearch" type="search" placeholder="වීඩියෝ සොයන්න..." /><select id="sortSelect" aria-label="Sort videos"><option value="new">අලුත්ම ඒවා</option><option value="title">නම අනුව</option></select></div>
       </div>
       <div class="video-grid" id="videoGrid"></div>
-      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>වීඩියෝ නැහැ</h3><p>වෙනත් වචනයක් භාවිතා කරන්න.</p></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>වීඩියෝ හමු වුණේ නැහැ</h3><p>වෙනත් වචනයක් හෝ කාණ්ඩයක් භාවිතා කර සොයන්න.</p></div>
     </section>
 
     <section class="cta section-wrap">
-      <div class="cta-orb"></div><div><div class="eyebrow">START TODAY</div><h2>අදම <span>ආරම්භ කරන්න.</span></h2><p>කුඩා පියවරකින් විශාල දැනුමක්.</p></div>
+      <div class="cta-orb"></div><div><div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div><h2>අදම ඉගෙනගැනීම <span>ආරම්භ කරන්න.</span></h2><p>කුඩා පියවරකින් විශාල දැනුමක් කරා යමු.</p></div>
       <a href="#library" class="cta-button">වීඩියෝ බලන්න <span>→</span></a>
     </section>
 
-    <section class="about section-wrap" id="about"><div class="about-mark">K<span>+</span></div><div><div class="eyebrow">ABOUT</div><h2>සිංහල Knowledge LK</h2><p>අධ්‍යාපනික YouTube වීඩියෝ සොයාගැනීමට නිර්මාණය කළ ඉගෙනුම් අවකාශයකි.</p></div></section>
+    <section class="about section-wrap" id="about"><div class="about-mark">K<span>+</span></div><div><div class="eyebrow">ABOUT US</div><h2>සිංහල Knowledge LK</h2><p>අන්තර්ජාලයේ ඇති ප්‍රයෝජනවත් අධ්‍යාපනික YouTube වීඩියෝ පහසුවෙන් සොයාගැනීමට සහ විෂය අනුව සංවිධානය කරගැනීමට නිර්මාණය කළ ඉගෙනුම් අවකාශයකි.</p></div></section>
   </main>
 
-  <footer><a class="footer-brand" href="#">සිංහල <b>Knowledge LK</b></a><span>© <span id="year"></span> Knowledge LK</span><a href="#home">↑</a></footer>
+  <footer><a class="footer-brand" href="#">සිංහල <b>Knowledge LK</b></a><span>© <span id="year"></span> සිංහල Knowledge LK. Learn something new every day.</span><a href="#home">ඉහළට ↑</a></footer>
 
   <div class="modal-backdrop hidden" id="videoModal">
-    <div class="modal video-modal"><button class="modal-close" data-close="videoModal">×</button><div class="player-wrap" id="playerWrap"></div><div class="video-modal-info"><div><span class="modal-category" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p></div><button class="save-btn" id="modalSave">♡ Save</button></div><a id="youtubeLink" class="youtube-link" target="_blank" rel="noopener">YouTube ↗</a></div>
+    <div class="modal video-modal"><button class="modal-close" data-close="videoModal">×</button><div class="player-wrap" id="playerWrap"></div><div class="video-modal-info"><div><span class="modal-category" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p></div><button class="save-btn" id="modalSave">♡ Save</button></div><a id="youtubeLink" class="youtube-link" target="_blank" rel="noopener">YouTube හි බලන්න ↗</a></div>
   </div>
 
   <div class="modal-backdrop hidden" id="adminModal">
     <div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button>
-      <div class="admin-login" id="adminLogin"><div class="admin-logo">K+</div><div class="eyebrow">CONTROL ROOM</div><h2>Admin Login</h2><p>වීඩියෝ සහ කාණ්ඩ කළමනාකරණය.</p><form id="loginForm"><label>Email<input id="adminEmail" type="email" required placeholder="admin@example.com" /></label><label>Password<input id="adminPass" type="password" required placeholder="password" /></label><button class="primary-btn full-btn" id="loginSubmit" type="submit">Secure Login →</button><p class="login-error" id="loginError"></p></form></div>
+      <div class="admin-login" id="adminLogin"><div class="admin-logo">K+</div><div class="eyebrow">KNOWLEDGE LK CONTROL ROOM</div><h2>Admin වෙත පිවිසෙන්න</h2><p>වීඩියෝ සහ කාණ්ඩ කළමනාකරණය කරන්න.</p><form id="loginForm"><label>Email Address<input id="adminEmail" type="email" autocomplete="username" required placeholder="admin@example.com" /></label><label>Password<input id="adminPass" type="password" autocomplete="current-password" required placeholder="Firebase password" /></label><button class="primary-btn full-btn" id="loginSubmit" type="submit">Secure Login →</button><p class="login-error" id="loginError" role="alert"></p></form></div>
       <div class="admin-panel hidden" id="adminPanel">
-        <div class="admin-panel-head"><div><div class="eyebrow">PANEL</div><h2>Dashboard</h2></div><button class="logout-btn" id="logoutBtn">Logout ↗</button></div>
-        <div class="admin-tabs">
-          <button class="admin-tab active" data-tab="videos">🎬 වීඩියෝ</button>
-          <button class="admin-tab" data-tab="playlists">📚 Playlists</button>
-          <button class="admin-tab" data-tab="categories">🗂️ කාණ්ඩ</button>
-          <button class="admin-tab" data-tab="settings">⚙️ Settings</button>
-        </div>
-        <div class="admin-tab-panel" id="tab-videos">
-          <div class="admin-stats"><div><b id="adminVideoCount">0</b><span>Videos</span></div><div><b id="adminCategoryCount">0</b><span>Categories</span></div><div><b id="adminPlaylistCount">0</b><span>Playlists</span></div></div>
-          <form id="videoForm" class="admin-form">
-            <h3 id="formHeading">＋ අලුත් වීඩියෝ</h3><input type="hidden" id="editId" />
-            <label>Title<input id="videoTitle" required maxlength="120" /></label>
-            <label>YouTube URL<input id="videoUrl" required type="url" placeholder="https://youtube.com/watch?v=..." /></label>
-            <label>Category<select id="videoCategory" required></select></label>
-            <label>Playlist<select id="videoPlaylist"><option value="">— None —</option></select></label>
-            <label>Description<textarea id="videoDescription" rows="3"></textarea></label>
-            <div class="form-actions"><button class="primary-btn" type="submit" id="submitVideo">එකතු කරන්න</button><button class="secondary-btn hidden" type="button" id="cancelEdit">Cancel</button></div>
-            <p class="form-message" id="formMessage"></p>
-          </form>
-          <div class="admin-list-head"><h3>වීඩියෝ</h3><span id="adminListCount"></span></div>
-          <div class="admin-video-list" id="adminVideoList"></div>
-        </div>
-        <div class="admin-tab-panel hidden" id="tab-playlists">
-          <form id="playlistForm" class="admin-form">
-            <h3 id="playlistFormHeading">＋ අලුත් Playlist</h3><input type="hidden" id="playlistEditId" />
-            <label>Name<input id="playlistName" required maxlength="80" /></label>
-            <label>Description<textarea id="playlistDescription" rows="2"></textarea></label>
-            <label>Cover Image URL<input id="playlistCover" type="url" placeholder="https://..." /></label>
-            <div class="form-actions"><button class="primary-btn" type="submit" id="submitPlaylist">එකතු කරන්න</button><button class="secondary-btn hidden" type="button" id="cancelPlaylistEdit">Cancel</button></div>
-            <p class="form-message" id="playlistFormMessage"></p>
-          </form>
-          <div class="admin-list-head"><h3>Playlists</h3><span id="playlistListCount"></span></div>
-          <div class="admin-playlist-list" id="adminPlaylistList"></div>
-          <div id="playlistVideoManager" class="hidden">
-            <div class="admin-list-head"><h3>🎬 <span id="pvManagerTitle"></span></h3><button class="secondary-btn" id="closePvManager">×</button></div>
-            <div class="pv-add-row"><select id="pvSelectVideo"><option value="">— වීඩියෝ තෝරන්න —</option></select><button class="primary-btn" id="pvAddBtn">+ Add</button></div>
-            <div class="admin-playlist-video-list" id="playlistVideoList"></div>
-          </div>
-        </div>
-        <div class="admin-tab-panel hidden" id="tab-categories">
-          <form id="categoryForm" class="admin-form">
-            <h3>＋ අලුත් කාණ්ඩය</h3>
-            <label>Name (English)<input id="catName" required maxlength="60" placeholder="Cybersecurity" /></label>
-            <label>සිංහල<input id="catSi" required maxlength="60" placeholder="සයිබර්" /></label>
-            <label>Icon<input id="catIcon" maxlength="4" placeholder="🔐" /></label>
-            <label>Color<input id="catColor" maxlength="9" placeholder="#4d8eff" /></label>
-            <div class="form-actions"><button class="primary-btn" type="submit">Add</button></div>
-            <p class="form-message" id="categoryFormMessage"></p>
-          </form>
-          <div class="admin-list-head"><h3>කාණ්ඩ</h3><span id="categoryListCount"></span></div>
-          <div class="admin-video-list" id="adminCategoryList"></div>
-        </div>
-        <div class="admin-tab-panel hidden" id="tab-settings">
-          <form id="settingsForm" class="admin-form">
-            <h3>⚙️ Site Settings</h3>
-            <label>Site Title<input id="setTitle" maxlength="80" /></label>
-            <label>Hero Heading<input id="setHero" maxlength="120" /></label>
-            <label>Hero Description<textarea id="setHeroDesc" rows="2"></textarea></label>
-            <label>Footer Text<input id="setFooter" maxlength="120" /></label>
-            <div class="form-actions"><button class="primary-btn" type="submit">Save</button></div>
-            <p class="form-message" id="settingsMessage"></p>
-          </form>
-        </div>
+        <div class="admin-panel-head"><div><div class="eyebrow">CONTROL PANEL</div><h2>Admin Dashboard</h2></div><button class="logout-btn" id="logoutBtn">Logout ↗</button></div>
+        <div class="admin-stats"><div><b id="adminVideoCount">0</b><span>Videos</span></div><div><b id="adminCategoryCount">0</b><span>Categories</span></div></div>
+        <form id="videoForm" class="admin-form"><h3 id="formHeading">＋ අලුත් වීඩියෝවක් එක් කරන්න</h3><input type="hidden" id="editId" /><label>Video Title<input id="videoTitle" required maxlength="120" placeholder="වීඩියෝවේ නම" /></label><label>YouTube URL<input id="videoUrl" required type="url" placeholder="https://www.youtube.com/watch?v=..." /></label><label>Category<select id="videoCategory" required></select></label><label>Description<textarea id="videoDescription" rows="3" placeholder="වීඩියෝව ගැන කෙටි විස්තරයක්..."></textarea></label><div class="form-actions"><button class="primary-btn" type="submit" id="submitVideo">වීඩියෝව එක් කරන්න</button><button class="secondary-btn hidden" type="button" id="cancelEdit">අවලංගු කරන්න</button></div><p class="form-message" id="formMessage"></p></form>
+        <div class="admin-list-head"><h3>වීඩියෝ කළමනාකරණය</h3><span id="adminListCount"></span></div><div class="admin-video-list" id="adminVideoList"></div>
+        <div class="admin-note">🔒 Firebase Authentication සහ Cloud Firestore මඟින් ආරක්ෂිතව කළමනාකරණය වේ. Admin අවසරය ඇති ගිණුමට පමණක් වීඩියෝ එක් කිරීම, සංස්කරණය සහ මකා දැමීම කළ හැක.</div>
       </div>
     </div>
   </div>
   <div class="toast" id="toast"></div>
+  <!-- Firebase Web SDK (compat) -->
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
