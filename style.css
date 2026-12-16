@@ -50,3 +50,11 @@ footer{background:#fff;border-top:1px solid #e8ecf1;color:#7b8798}.footer-brand{
 .admin-video-item{border-color:#e7ebf1}.admin-video-item b{color:#29364b}.admin-note{background:#f5f7fa;color:#687386}
 .toast{background:#263f6d}
 @media(max-width:650px){.hero{padding-top:42px}.hero h1{font-size:37px}.hero-art{filter:saturate(.55)}.stats{border-radius:12px}.category-section,.library-section{padding-top:62px}.section-heading h2{font-size:24px}}
+
+/* Adsterra placements */
+.ad-section{padding-top:24px;padding-bottom:28px;text-align:center}
+.ad-label{font:600 9px Inter,sans-serif;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase;margin-bottom:10px}
+#container-301086d7fcc09ac97e79a4dc4f742e27{width:100%;min-height:0;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.direct-ad-link{display:flex;justify-content:space-between;align-items:center;gap:15px;max-width:720px;margin:14px auto 0;padding:13px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--muted);font-size:11px}
+.direct-ad-link b{color:#6d98ef;font-size:11px}
+.direct-ad-link:hover{border-color:#719fff80}

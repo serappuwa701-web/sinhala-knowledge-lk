@@ -31,3 +31,12 @@ Firebase පරීක්ෂා කිරීම්
 Firebase web config එක browser එකට පෙනෙන public configuration එකකි. එය password එකක් නොවේ. ආරක්ෂාව සඳහා Firebase Authentication සහ Firestore Security Rules භාවිතා කරයි. Admin password එක කිසිවිටක script.js තුළ ලියන්න එපා. ADMIN_UID පරීක්ෂාව UI පැත්තේ අමතර පාලනයක් පමණක් වන අතර සැබෑ ලිවීමේ ආරක්ෂාව Firestore Rules මඟින් පාලනය වේ.
 
 සටහන: Firestore collection එකේ තවම ලේඛන නොමැති නම් වීඩියෝ ලැයිස්තුව හිස්ව පෙන්වයි. Admin Dashboard එකෙන් පළමු වීඩියෝව එක් කරන්න.
+
+
+Adsterra දැන්වීම්
+------------------
+- Adsterra scripts තුන index.html තුළ එක් කර ඇත.
+- Banner code එක සඳහා container ID එක දැන්වීම් ස්ථානයේ තබා ඇත.
+- ලබාදුන් direct ad URL එක අනුග්‍රහක සබැඳියක් ලෙස පෙන්වයි.
+- Adsterra dashboard එකෙන් site/domain එක approve කර ඇති බවත්, ad units සක්‍රිය බවත් තහවුරු කරන්න.
+- දැන්වීම් පෙන්වීම Adsterra approval, browser settings/ad blockers සහ network availability මත රඳා පවතී.
